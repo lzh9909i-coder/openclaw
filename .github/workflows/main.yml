@@ -1,0 +1,10 @@
+name: Install OpenClaw
+on: [workflow_dispatch]
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install OpenClaw
+        run: |
+          npm install -g openclaw@latest
+          openclaw --version
